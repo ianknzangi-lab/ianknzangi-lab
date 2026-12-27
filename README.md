@@ -8,7 +8,7 @@ My focus is on helping organisations understand what is happening across their o
 
 I use data analytics, business intelligence and visualisation to help businesses move from guesswork to evidence-based decision-making.
 
-## How I Can Help Your Business
+## How I Can Help Your Business/Organization
 
 I am interested in solving practical business problems through data:
 
